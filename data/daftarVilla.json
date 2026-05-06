@@ -1,0 +1,44 @@
+[
+  {
+    "id": "s1",
+    "nama": "Kebun Sawit Riau",
+    "harga": "Rp 50.000.000",
+    "deskripsi": "Lahan produktif seluas 2 hektar dengan usia tanam 5 tahun.",
+    "image": "https://pelitariau.com/assets/berita/41534871188-64299211697-kebun_sawit2.jpg"
+  },
+  {
+    "id": "s2",
+    "nama": "Lahan Sawit Kalimantan",
+    "harga": "Rp 45.000.000",
+    "deskripsi": "Lahan datar seluas 5 hektar, cocok untuk investasi jangka panjang.",
+    "image": "https://i0.wp.com/cabang.gapki.id/dir-site/uploads/2018/07/kebun-sawit-sawitorid.jpg"
+  },
+  {
+    "id": "s3",
+    "nama": "Perkebunan Sawit Sumatra",
+    "harga": "Rp 60.000.000",
+    "deskripsi": "Kebun terawat dengan akses jalan aspal, luas 3 hektar.",
+    "image": "https://cdn.antaranews.com/cache/1200x800/2026/02/11/panensawit.jpg"
+  },
+  {
+    "id": "s4",
+    "nama": "Bibit Sawit Unggul",
+    "harga": "Rp 10.000.000",
+    "deskripsi": "Lahan pembibitan sawit kualitas premium bersertifikat.",
+    "image": "https://www.asianagri.com/wp-content/uploads/2025/03/Bibit-Topaz-Main-Nursery-Usia-10-Bulan-siap-tanam-2.jpg"
+  },
+  {
+    "id": "s5",
+    "nama": "Lahan Gambut Produktif",
+    "harga": "Rp 40.000.000",
+    "deskripsi": "Lahan sawit di area gambut yang sudah dikelola dengan sistem drainase baik.",
+    "image": "https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=500"
+  },
+  {
+    "id": "s6",
+    "nama": "Kebun Sawit Jambi",
+    "harga": "Rp 55.000.000",
+    "deskripsi": "Lokasi strategis dekat pabrik pengolahan kelapa sawit.",
+    "image": "https://blue.kumparan.com/image/upload/fl_progressive,fl_lossy,c_fill,f_auto,q_auto:best,w_640/v1486196606/srskpijo7bf7cgowbczy.jpg"
+  }
+]
